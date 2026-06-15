@@ -1,0 +1,1449 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>MINOVA Couture — Tote Bags Wax Africain</title>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,700;1,400&family=Dancing+Script:wght@600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+* { margin:0; padding:0; box-sizing:border-box; }
+
+:root {
+  --cream: #f7f0e8;
+  --beige: #ede0d0;
+  --beige2: #e2cdb8;
+  --green: #2a4a1e;
+  --green2: #3d6b2c;
+  --gold: #c8a84b;
+  --brown: #8b5e3c;
+  --text: #2c2416;
+  --muted: #8a7060;
+}
+
+body {
+  font-family: 'Inter', sans-serif;
+  background: var(--cream);
+  color: var(--text);
+  overflow-x: hidden;
+}
+
+/* NAV */
+nav {
+  position: fixed; top:0; left:0; right:0; z-index:100;
+  display:flex; align-items:center; justify-content:space-between;
+  padding:1rem 2.5rem;
+  background: rgba(247,240,232,0.92);
+  backdrop-filter: blur(8px);
+  border-bottom: 1px solid var(--beige2);
+}
+.logo-nav {
+  display:flex; align-items:baseline; gap:0.3rem;
+  text-decoration:none;
+}
+.logo-nav .m { font-family:'Playfair Display',serif; font-weight:700; font-size:1.3rem; color:var(--green); }
+.logo-nav .c { font-family:'Dancing Script',cursive; font-size:1.2rem; color:var(--brown); }
+nav ul { list-style:none; display:flex; gap:2rem; }
+nav a { text-decoration:none; font-size:0.85rem; color:var(--muted); transition:color 0.2s; }
+nav a:hover { color:var(--green); }
+.nav-cta {
+  background:var(--green); color:white !important;
+  padding:0.5rem 1.2rem; border-radius:50px; font-size:0.8rem !important;
+}
+
+/* HERO */
+.hero {
+  min-height:100vh;
+  display:flex; flex-direction:column; align-items:center; justify-content:center;
+  text-align:center; padding:6rem 2rem 4rem;
+  position:relative; overflow:hidden;
+}
+.hero-bg-circle {
+  position:absolute;
+  width:70vw; max-width:600px;
+  aspect-ratio:1;
+  background: radial-gradient(circle, var(--beige) 60%, transparent 100%);
+  border-radius:50%;
+  z-index:0;
+}
+.hero-deco {
+  position:absolute; opacity:0.18;
+  font-size:5rem; pointer-events:none;
+}
+.hero-deco.tl { top:12%; left:5%; transform:rotate(-20deg); }
+.hero-deco.tr { top:15%; right:6%; transform:rotate(15deg); }
+.hero-deco.bl { bottom:15%; left:8%; transform:rotate(10deg); }
+.hero-deco.br { bottom:12%; right:5%; transform:rotate(-10deg); }
+
+.hero-content { position:relative; z-index:1; }
+.hero-eyebrow {
+  font-size:0.75rem; letter-spacing:0.25em; text-transform:uppercase;
+  color:var(--muted); margin-bottom:1.2rem;
+  display:flex; align-items:center; gap:0.8rem; justify-content:center;
+}
+.hero-eyebrow::before,.hero-eyebrow::after {
+  content:''; width:40px; height:1px; background:var(--beige2);
+}
+.hero-title {
+  font-family:'Playfair Display',serif;
+  font-size:clamp(3rem,8vw,6rem);
+  font-weight:700; color:var(--green);
+  line-height:1; letter-spacing:-0.02em;
+  margin-bottom:0.1rem;
+}
+.hero-script {
+  font-family:'Dancing Script',cursive;
+  font-size:clamp(2rem,5vw,4rem);
+  color:var(--brown); margin-bottom:1rem;
+}
+.hero-tagline {
+  font-size:1rem; color:var(--muted);
+  max-width:400px; margin:0 auto 2.5rem;
+  line-height:1.7;
+}
+.hero-btns { display:flex; gap:1rem; justify-content:center; flex-wrap:wrap; }
+.btn {
+  padding:0.85rem 2rem; border-radius:50px;
+  font-family:'Inter',sans-serif; font-size:0.9rem;
+  cursor:pointer; transition:all 0.25s; text-decoration:none; display:inline-block;
+}
+.btn-green { background:var(--green); color:white; border:none; }
+.btn-green:hover { background:var(--green2); transform:translateY(-2px); }
+.btn-outline { background:transparent; border:1.5px solid var(--beige2); color:var(--text); }
+.btn-outline:hover { border-color:var(--green); color:var(--green); transform:translateY(-2px); }
+
+.hero-badges {
+  display:flex; gap:1rem; justify-content:center; flex-wrap:wrap;
+  margin-top:2.5rem;
+}
+.badge {
+  display:flex; align-items:center; gap:0.5rem;
+  background:white; border:1px solid var(--beige2);
+  border-radius:50px; padding:0.45rem 1rem;
+  font-size:0.78rem; color:var(--muted);
+}
+.badge-icon { font-size:1rem; }
+
+/* SECTION */
+section { padding:5rem 2.5rem; }
+.section-tag {
+  font-size:0.7rem; letter-spacing:0.3em; text-transform:uppercase;
+  color:var(--brown); margin-bottom:0.6rem;
+}
+.section-title {
+  font-family:'Playfair Display',serif; font-weight:700;
+  font-size:clamp(1.8rem,4vw,2.8rem); color:var(--green);
+  line-height:1.2; margin-bottom:0.5rem;
+}
+.section-script {
+  font-family:'Dancing Script',cursive; font-size:1.6rem;
+  color:var(--brown); display:block; margin-bottom:1rem;
+}
+.section-desc {
+  font-size:0.95rem; color:var(--muted); line-height:1.8;
+  max-width:520px;
+}
+
+/* TRANSFORMATION 3D */
+#transformation {
+  background: white;
+  display:flex; align-items:center; justify-content:space-between;
+  gap:4rem; flex-wrap:wrap;
+}
+.transfo-text { flex:1; min-width:260px; }
+.transfo-visual {
+  flex:1; min-width:300px;
+  display:flex; flex-direction:column; align-items:center;
+  gap:2rem;
+}
+
+.bag-demo {
+  position:relative; perspective:1000px;
+  width:260px; height:340px; cursor:pointer;
+}
+.bag-demo-inner {
+  width:100%; height:100%;
+  transform-style:preserve-3d;
+  transition:transform 0.9s cubic-bezier(0.4,0,0.2,1);
+}
+.bag-demo.flipped .bag-demo-inner { transform:rotateY(180deg); }
+.bag-face-f, .bag-face-b {
+  position:absolute; inset:0;
+  backface-visibility:hidden;
+  border-radius:20px; overflow:hidden;
+  display:flex; flex-direction:column; align-items:center; justify-content:center;
+  border:1.5px solid var(--beige2);
+}
+.bag-face-f {
+  background:white;
+  box-shadow:0 8px 40px rgba(44,36,22,0.1);
+}
+.bag-face-b {
+  background:white;
+  transform:rotateY(180deg);
+  box-shadow:0 8px 40px rgba(44,36,22,0.1);
+}
+.bag-canvas-wrap {
+  width:200px; height:240px; border-radius:14px; overflow:hidden;
+  margin-bottom:1rem;
+  box-shadow:0 4px 20px rgba(44,36,22,0.12);
+}
+.bag-label-tag {
+  background:var(--cream); border:1px solid var(--beige2);
+  border-radius:6px; padding:0.3rem 0.8rem;
+  font-family:'Playfair Display',serif; font-size:0.7rem;
+  font-weight:700; color:var(--green); letter-spacing:0.05em;
+}
+.bag-handles-wrap {
+  display:flex; gap:55px; margin-bottom:-10px;
+}
+.bag-handle {
+  width:9px; height:50px;
+  background:var(--beige2);
+  border-radius:50px;
+  border:1px solid #cbb89a;
+}
+.bag-state-label {
+  font-size:0.75rem; color:var(--muted); letter-spacing:0.08em;
+  text-transform:uppercase; text-align:center; margin-top:0.5rem;
+}
+.pouch-shape {
+  width:220px; height:140px;
+  border-radius:14px;
+  overflow:hidden;
+  box-shadow:0 4px 20px rgba(44,36,22,0.12);
+  border:1px solid var(--beige2);
+  position:relative;
+}
+.pouch-flap {
+  position:absolute; top:0; left:0; right:0; height:48px;
+  background:rgba(0,0,0,0.08); border-bottom:1px solid rgba(255,255,255,0.3);
+  border-radius:14px 14px 0 0;
+}
+.pouch-snap {
+  position:absolute; top:36px; left:50%; transform:translateX(-50%);
+  width:16px; height:16px; border-radius:50%;
+  background:var(--gold);
+  box-shadow:0 2px 6px rgba(0,0,0,0.2);
+}
+.pouch-label {
+  position:absolute; bottom:12px; left:50%; transform:translateX(-50%);
+  background:rgba(255,255,255,0.9); border-radius:4px;
+  padding:0.2rem 0.5rem; font-size:0.6rem; font-weight:700;
+  color:var(--green); white-space:nowrap;
+}
+
+.flip-btn {
+  background:var(--green); color:white;
+  border:none; padding:0.7rem 2rem; border-radius:50px;
+  font-family:'Inter',sans-serif; font-size:0.85rem;
+  cursor:pointer; transition:all 0.25s;
+  display:flex; align-items:center; gap:0.5rem;
+}
+.flip-btn:hover { background:var(--green2); transform:translateY(-2px); }
+.flip-label { font-size:0.78rem; color:var(--muted); }
+
+.features-list { list-style:none; margin-top:2rem; }
+.features-list li {
+  display:flex; align-items:flex-start; gap:0.8rem;
+  padding:0.9rem 0; border-bottom:1px solid var(--beige);
+  font-size:0.9rem;
+}
+.features-list li:last-child { border-bottom:none; }
+.feat-icon {
+  width:36px; height:36px; flex-shrink:0;
+  background:var(--beige); border-radius:50%;
+  display:flex; align-items:center; justify-content:center;
+  font-size:1rem;
+}
+.feat-text strong { display:block; font-weight:600; color:var(--text); margin-bottom:0.15rem; }
+.feat-text span { color:var(--muted); font-size:0.83rem; }
+
+/* GALLERY */
+#collection { background:var(--cream); }
+.collection-header {
+  display:flex; align-items:flex-end; justify-content:space-between;
+  margin-bottom:2.5rem; flex-wrap:wrap; gap:1.5rem;
+}
+.gallery-grid {
+  display:grid;
+  grid-template-columns:repeat(auto-fill, minmax(200px,1fr));
+  gap:1rem;
+}
+.gallery-card {
+  position:relative; cursor:pointer;
+  border-radius:16px; overflow:hidden;
+  background:white;
+  border:1.5px solid var(--beige2);
+  transition:all 0.3s;
+  aspect-ratio:1;
+}
+.gallery-card:hover { transform:translateY(-4px); box-shadow:0 12px 36px rgba(44,36,22,0.14); border-color:#cbb89a; }
+.gallery-card img {
+  width:100%; height:100%; display:block;
+  object-fit:cover; object-position:center 65%;
+  transition:transform 0.4s;
+}
+.gallery-card:hover img { transform:scale(1.04); }
+.gallery-overlay {
+  position:absolute; inset:0;
+  background:linear-gradient(to top, rgba(42,74,30,0.85) 0%, transparent 55%);
+  opacity:0; transition:opacity 0.3s;
+  display:flex; flex-direction:column; justify-content:flex-end;
+  padding:1rem;
+}
+.gallery-card:hover .gallery-overlay { opacity:1; }
+.gallery-name { font-family:'Playfair Display',serif; font-size:1rem; color:white; font-weight:700; }
+.gallery-price { font-size:0.85rem; color:rgba(255,255,255,0.8); margin-top:0.2rem; }
+.gallery-hint {
+  position:absolute; top:10px; right:10px;
+  background:rgba(255,255,255,0.9); border-radius:50px;
+  padding:0.25rem 0.6rem; font-size:0.65rem; color:var(--green);
+  font-weight:600; letter-spacing:0.05em; opacity:0; transition:opacity 0.3s;
+}
+.gallery-card:hover .gallery-hint { opacity:1; }
+.badge-pill {
+  position:absolute; top:10px; left:10px; z-index:2;
+  background:var(--green); color:white;
+  font-size:0.62rem; letter-spacing:0.08em; text-transform:uppercase;
+  padding:0.25rem 0.6rem; border-radius:50px; font-weight:600;
+}
+.badge-pill.gold { background:var(--gold); }
+
+/* LIGHTBOX */
+.lightbox {
+  display:none; position:fixed; inset:0; z-index:300;
+  background:rgba(44,36,22,0.75); backdrop-filter:blur(8px);
+  align-items:center; justify-content:center; padding:1.5rem;
+}
+.lightbox.open { display:flex; }
+.lightbox-inner {
+  background:white; border-radius:24px;
+  max-width:560px; width:100%;
+  display:flex; flex-direction:column;
+  overflow:hidden;
+  box-shadow:0 30px 80px rgba(44,36,22,0.25);
+  max-height:90vh;
+}
+.lightbox-img {
+  width:100%; height:320px; object-fit:cover; object-position:center 60%;
+  display:block;
+}
+.lightbox-body { padding:1.5rem 1.8rem 2rem; }
+.lightbox-name { font-family:'Playfair Display',serif; font-size:1.6rem; color:var(--green); margin-bottom:0.3rem; }
+.lightbox-sub { font-size:0.88rem; color:var(--muted); margin-bottom:1.2rem; }
+.lightbox-features {
+  display:flex; flex-wrap:wrap; gap:0.5rem; margin-bottom:1.5rem;
+}
+.lf-tag {
+  background:var(--cream); border:1px solid var(--beige2);
+  border-radius:50px; padding:0.3rem 0.8rem;
+  font-size:0.75rem; color:var(--text);
+}
+.lightbox-row { display:flex; align-items:center; justify-content:space-between; }
+.lightbox-price { font-size:1.8rem; font-weight:700; color:var(--brown); }
+.lightbox-close {
+  position:absolute; top:1rem; right:1.2rem; z-index:10;
+  background:white; border:none; border-radius:50%;
+  width:36px; height:36px; font-size:1.1rem; cursor:pointer;
+  box-shadow:0 2px 12px rgba(0,0,0,0.15);
+}
+
+/* TISSUS → supprimé, remplacé par galerie */
+#tissus { background:white; }
+.tissus-intro {
+  display:flex; align-items:flex-start; justify-content:space-between;
+  gap:3rem; flex-wrap:wrap; margin-bottom:2rem;
+}
+.tissus-grid { display:none; }
+
+/* PRODUCT stuff gardé pour la section tissus */
+.product-card { display:none; }
+.product-img { display:none; }
+.product-body { display:none; }
+.product-name { font-family:'Playfair Display',serif; }
+.product-sub { font-size:0.8rem; color:var(--muted); }
+.product-price { font-size:1.25rem; font-weight:700; color:var(--brown); }
+.product-btn { background:var(--green); color:white; border:none; padding:0.5rem 1.2rem; border-radius:50px; font-size:0.8rem; font-family:'Inter',sans-serif; cursor:pointer; }
+.product-row { display:flex; align-items:center; justify-content:space-between; }
+
+/* TISSUS */
+#tissus { background:white; }
+.tissus-intro {
+  display:flex; align-items:flex-start; justify-content:space-between;
+  gap:3rem; flex-wrap:wrap; margin-bottom:3rem;
+}
+.tissus-grid {
+  display:grid;
+  grid-template-columns:repeat(auto-fill, minmax(150px,1fr));
+  gap:1.2rem;
+}
+.tissu-card {
+  border-radius:16px; overflow:hidden; position:relative;
+  border:1.5px solid var(--beige2); background:white;
+  transition:all 0.3s; cursor:pointer;
+}
+.tissu-card:hover { transform:scale(1.04); box-shadow:0 8px 28px rgba(44,36,22,0.12); }
+.tissu-canvas { display:block; width:100%; height:150px; }
+.tissu-name {
+  padding:0.6rem 0.8rem;
+  font-size:0.78rem; font-weight:600; color:var(--green);
+  text-align:center;
+}
+.tissu-avail {
+  font-size:0.68rem; color:var(--muted); text-align:center; margin-top:0.1rem;
+  padding-bottom:0.5rem;
+}
+
+/* PROCESS */
+#process { background:var(--cream); }
+.process-grid {
+  display:grid; grid-template-columns:repeat(auto-fit, minmax(180px,1fr));
+  gap:1.5rem; margin-top:3rem;
+}
+.process-step {
+  background:white; border-radius:18px;
+  border:1.5px solid var(--beige2);
+  padding:1.8rem 1.5rem; text-align:center;
+  transition:all 0.3s;
+}
+.process-step:hover { border-color:#cbb89a; transform:translateY(-4px); }
+.step-icon { font-size:2rem; margin-bottom:1rem; }
+.step-num {
+  font-family:'Dancing Script',cursive; font-size:2.5rem;
+  color:var(--beige2); line-height:1; margin-bottom:0.5rem;
+}
+.step-title { font-weight:600; color:var(--green); margin-bottom:0.4rem; font-size:0.95rem; }
+.step-desc { font-size:0.83rem; color:var(--muted); line-height:1.6; }
+
+/* VIDEO */
+#video-section { background:var(--beige); padding:5rem 2.5rem; text-align:center; }
+.video-wrapper {
+  position:relative; max-width:480px; margin:2.5rem auto 0;
+  border-radius:24px; overflow:hidden;
+  box-shadow:0 20px 60px rgba(44,36,22,0.18);
+  border:3px solid white;
+}
+.video-wrapper video {
+  width:100%; display:block;
+}
+.video-overlay-text {
+  position:absolute; bottom:0; left:0; right:0;
+  background:linear-gradient(to top, rgba(42,74,30,0.85) 0%, transparent 100%);
+  padding:2rem 1.5rem 1.5rem;
+  color:white; text-align:left;
+}
+.video-overlay-text .vot-tag {
+  font-size:0.7rem; letter-spacing:0.2em; text-transform:uppercase;
+  opacity:0.7; margin-bottom:0.3rem;
+}
+.video-overlay-text .vot-title {
+  font-family:'Playfair Display',serif; font-size:1.2rem;
+}
+.video-caption {
+  margin-top:1.2rem; font-size:0.85rem; color:var(--muted);
+  font-style:italic;
+}
+
+/* AVIS */
+#avis { background:white; }
+.avis-grid {
+  display:grid; grid-template-columns:repeat(auto-fill, minmax(260px,1fr));
+  gap:1.5rem; margin-top:2.5rem;
+}
+.avis-card {
+  background:var(--cream); border-radius:16px;
+  border:1.5px solid var(--beige2); padding:1.5rem;
+}
+.avis-stars { color:var(--gold); font-size:0.9rem; margin-bottom:0.8rem; }
+.avis-text {
+  font-family:'Playfair Display',serif; font-style:italic;
+  font-size:0.95rem; color:var(--text); line-height:1.7;
+  margin-bottom:1.2rem;
+}
+.avis-author { display:flex; align-items:center; gap:0.7rem; }
+.avis-avatar {
+  width:36px; height:36px; border-radius:50%;
+  background:var(--green); color:white;
+  display:flex; align-items:center; justify-content:center;
+  font-size:0.8rem; font-weight:700;
+}
+.avis-name { font-size:0.88rem; font-weight:600; }
+.avis-loc { font-size:0.75rem; color:var(--muted); }
+
+/* CONTACT */
+#contact {
+  background:var(--green);
+  color:white; text-align:center;
+}
+#contact .section-tag { color:rgba(255,255,255,0.6); }
+#contact .section-title { color:white; }
+#contact .section-script { color:#c8e6b0; }
+.contact-wrapper {
+  display:flex; gap:4rem; align-items:flex-start; flex-wrap:wrap;
+  margin-top:3rem;
+}
+.contact-info { flex:1; min-width:220px; text-align:left; }
+.contact-form-wrap { flex:2; min-width:280px; }
+.contact-social {
+  margin-top:2rem; display:flex; flex-direction:column; gap:0.8rem;
+}
+.social-item {
+  display:flex; align-items:center; gap:0.8rem;
+  font-size:0.9rem; color:rgba(255,255,255,0.85);
+}
+.social-icon {
+  width:36px; height:36px; border-radius:50%;
+  background:rgba(255,255,255,0.15);
+  display:flex; align-items:center; justify-content:center;
+  font-size:1rem;
+}
+.contact-form {
+  display:flex; flex-direction:column; gap:1rem;
+}
+.form-row { display:flex; gap:1rem; flex-wrap:wrap; }
+.form-group { flex:1; min-width:180px; }
+.form-group input, .form-group textarea, .form-group select {
+  width:100%; padding:0.85rem 1rem;
+  background:rgba(255,255,255,0.12);
+  border:1px solid rgba(255,255,255,0.2);
+  border-radius:12px; color:white;
+  font-family:'Inter',sans-serif; font-size:0.9rem;
+  transition:border-color 0.2s;
+}
+.form-group input::placeholder,.form-group textarea::placeholder {
+  color:rgba(255,255,255,0.45);
+}
+.form-group input:focus,.form-group textarea:focus,.form-group select:focus {
+  outline:none; border-color:rgba(255,255,255,0.6);
+}
+.form-group textarea { height:110px; resize:vertical; }
+.form-group select option { background:#2a4a1e; }
+.btn-white {
+  background:white; color:var(--green);
+  border:none; font-weight:700; font-size:0.95rem;
+  padding:0.9rem 2.5rem; border-radius:50px;
+  cursor:pointer; transition:all 0.25s; font-family:'Inter',sans-serif;
+}
+.btn-white:hover { background:var(--cream); transform:translateY(-2px); }
+
+/* FOOTER */
+footer {
+  background:#1e3514; color:rgba(255,255,255,0.5);
+  padding:1.8rem 2.5rem;
+  display:flex; align-items:center; justify-content:space-between;
+  flex-wrap:wrap; gap:1rem; font-size:0.8rem;
+}
+.footer-logo { display:flex; align-items:baseline; gap:0.3rem; }
+.footer-logo .m { font-family:'Playfair Display',serif; font-weight:700; font-size:1.1rem; color:white; }
+.footer-logo .c { font-family:'Dancing Script',cursive; font-size:1rem; color:#c8e6b0; }
+
+/* MODAL */
+.modal-bg {
+  display:none; position:fixed; inset:0; z-index:200;
+  background:rgba(44,36,22,0.6); backdrop-filter:blur(4px);
+  align-items:center; justify-content:center;
+}
+.modal-bg.open { display:flex; }
+.modal-box {
+  background:white; border-radius:24px; padding:3rem 2.5rem;
+  max-width:420px; width:90%; text-align:center;
+  border:1.5px solid var(--beige2); position:relative;
+}
+.modal-close {
+  position:absolute; top:1rem; right:1.2rem;
+  background:none; border:none; font-size:1.3rem; cursor:pointer; color:var(--muted);
+}
+.modal-icon { font-size:3rem; margin-bottom:1rem; }
+.modal-title { font-family:'Playfair Display',serif; color:var(--green); font-size:1.8rem; margin-bottom:0.5rem; }
+.modal-desc { color:var(--muted); font-size:0.9rem; line-height:1.7; margin-bottom:2rem; }
+
+/* DECO SVG */
+.deco-leaf { opacity:0.15; pointer-events:none; position:absolute; }
+
+/* SCROLL ANIM */
+.fade-up { opacity:0; transform:translateY(24px); transition:opacity 0.65s ease, transform 0.65s ease; }
+.fade-up.in { opacity:1; transform:none; }
+
+@media (max-width:700px) {
+  nav ul { display:none; }
+  nav { padding:1rem 1.5rem; }
+  section { padding:3.5rem 1.5rem; }
+  #transformation { flex-direction:column; }
+  .contact-wrapper { flex-direction:column; }
+  .tissus-intro { flex-direction:column; }
+  footer { flex-direction:column; text-align:center; }
+}
+</style>
+</head>
+<body>
+
+<!-- NAV -->
+<nav>
+  <a href="#" class="logo-nav"><span class="m">MINOVA</span><span class="c">Couture</span></a>
+  <ul>
+    <li><a href="#collection">Collection</a></li>
+    <li><a href="#tissus">Tissus</a></li>
+    <li><a href="#process">Comment ça marche</a></li>
+    <li><a href="#avis">Avis</a></li>
+    <li><a href="#contact" class="nav-cta">Commander</a></li>
+  </ul>
+</nav>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="hero-bg-circle"></div>
+  <div class="hero-deco tl">🌿</div>
+  <div class="hero-deco tr">🍃</div>
+  <div class="hero-deco bl">🌱</div>
+  <div class="hero-deco br">♡</div>
+
+  <div class="hero-content fade-up">
+    <p class="hero-eyebrow">Fait main avec amour · Wax africain</p>
+    <h1 class="hero-title">MINOVA</h1>
+    <p class="hero-script">Couture</p>
+    <p class="hero-tagline">Des tote bags en tissu wax cousus à la main — légers, colorés, et qui se replient en pochette.</p>
+    <div class="hero-btns">
+      <a href="#collection" class="btn btn-green">Voir la collection</a>
+      <a href="#contact" class="btn btn-outline">Commander</a>
+    </div>
+    <div class="hero-badges">
+      <div class="badge"><span class="badge-icon">🧵</span> Fait main</div>
+      <div class="badge"><span class="badge-icon">♻️</span> Se replie</div>
+      <div class="badge"><span class="badge-icon">🌍</span> Wax africain</div>
+      <div class="badge"><span class="badge-icon">📦</span> Livraison rapide</div>
+    </div>
+  </div>
+</section>
+
+<!-- TRANSFORMATION 3D -->
+<section id="transformation">
+  <div class="transfo-text fade-up">
+    <p class="section-tag">Le petit plus MINOVA</p>
+    <h2 class="section-title">Sac ou pochette<span class="section-script">à vous de choisir ♡</span></h2>
+    <p class="section-desc" style="margin-bottom:2rem">Votre tote bag se replie sur lui-même grâce à un ingénieux système de pliage, et se ferme avec un bouton-pression. Pratique, léger, toujours avec vous.</p>
+    <ul class="features-list">
+      <li>
+        <div class="feat-icon">👜</div>
+        <div class="feat-text"><strong>Tote Bag Pratique</strong><span>Parfait pour les courses, la plage, le quotidien.</span></div>
+      </li>
+      <li>
+        <div class="feat-icon">🔄</div>
+        <div class="feat-text"><strong>Se replie en pochette</strong><span>Glisse dans votre sac en un clin d'œil.</span></div>
+      </li>
+      <li>
+        <div class="feat-icon">🪶</div>
+        <div class="feat-text"><strong>Léger & compact</strong><span>Moins de 150g — vous l'oubliez dans votre poche.</span></div>
+      </li>
+      <li>
+        <div class="feat-icon">🧵</div>
+        <div class="feat-text"><strong>Coutures renforcées</strong><span>Conçu pour durer avec des finitions soignées.</span></div>
+      </li>
+    </ul>
+  </div>
+
+  <div class="transfo-visual fade-up">
+    <div class="bag-demo" id="bagDemo" onclick="flipBag()">
+      <div class="bag-demo-inner">
+        <!-- RECTO : SAC -->
+        <div class="bag-face-f">
+          <div class="bag-handles-wrap">
+            <div class="bag-handle"></div>
+            <div class="bag-handle"></div>
+          </div>
+          <div class="bag-canvas-wrap">
+            <canvas id="bagCanvas" width="200" height="240"></canvas>
+          </div>
+          <div class="bag-label-tag">MINOVA &amp; Couture</div>
+        </div>
+        <!-- VERSO : POCHETTE -->
+        <div class="bag-face-b">
+          <p style="font-size:0.75rem;color:var(--muted);margin-bottom:1rem;letter-spacing:0.08em;text-transform:uppercase">Replié en pochette</p>
+          <div class="pouch-shape">
+            <canvas id="pouchCanvas" width="220" height="140" style="width:100%;height:100%;display:block"></canvas>
+            <div class="pouch-flap"></div>
+            <div class="pouch-snap"></div>
+            <div class="pouch-label">MINOVA &amp; Couture</div>
+          </div>
+          <p style="font-size:0.8rem;color:var(--muted);margin-top:1.2rem;text-align:center">Bouton-pression · Format portefeuille</p>
+          <div class="bag-label-tag" style="margin-top:0.8rem">38 × 14 cm plié</div>
+        </div>
+      </div>
+    </div>
+    <button class="flip-btn" onclick="flipBag()">
+      <span id="flipIcon">🔄</span>
+      <span id="flipText">Voir replié en pochette</span>
+    </button>
+    <p class="flip-label">Cliquez pour voir la transformation</p>
+  </div>
+</section>
+
+<!-- COLLECTION -->
+<section id="collection">
+  <div class="collection-header fade-up">
+    <div>
+      <p class="section-tag">Notre collection</p>
+      <h2 class="section-title">Les modèles<span class="section-script">du moment ✨</span></h2>
+    </div>
+  </div>
+  <div class="gallery-grid" id="galleryGrid"></div>
+</section>
+
+<!-- LIGHTBOX -->
+<div class="lightbox" id="lightbox" onclick="closeLightbox(event)" style="position:fixed">
+  <div class="lightbox-inner" style="position:relative">
+    <button class="lightbox-close" onclick="document.getElementById('lightbox').classList.remove('open')">✕</button>
+    <img class="lightbox-img" id="lbImg" src="" alt="">
+    <div class="lightbox-body">
+      <div class="lightbox-name" id="lbName"></div>
+      <div class="lightbox-sub" id="lbSub"></div>
+      <div class="lightbox-features">
+        <span class="lf-tag">🧵 100% coton wax</span>
+        <span class="lf-tag">✂️ Cousu à la main</span>
+        <span class="lf-tag">🔄 Se replie en pochette</span>
+        <span class="lf-tag">🪶 Léger & compact</span>
+      </div>
+      <div class="lightbox-row">
+        <span class="lightbox-price">15 €</span>
+        <button class="btn btn-green" id="lbBtn" onclick="">Commander ce modèle</button>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- PROCESS -->
+<section id="process">
+  <div class="fade-up" style="text-align:center">
+    <p class="section-tag">Comment ça marche</p>
+    <h2 class="section-title">De votre commande<span class="section-script">à votre porte 📦</span></h2>
+  </div>
+  <div class="process-grid">
+    <div class="process-step fade-up">
+      <div class="step-num">01</div>
+      <div class="step-icon">👀</div>
+      <div class="step-title">Choisissez</div>
+      <div class="step-desc">Parcourez la collection ou demandez un modèle sur mesure dans le tissu de votre choix.</div>
+    </div>
+    <div class="process-step fade-up">
+      <div class="step-num">02</div>
+      <div class="step-icon">💬</div>
+      <div class="step-title">Commandez</div>
+      <div class="step-desc">Contactez-nous via le formulaire, Instagram ou WhatsApp. Réponse sous 24h.</div>
+    </div>
+    <div class="process-step fade-up">
+      <div class="step-num">03</div>
+      <div class="step-icon">🧵</div>
+      <div class="step-title">Couture</div>
+      <div class="step-desc">Votre sac est cousu à la main avec amour. Délai : 3 à 5 jours ouvrés.</div>
+    </div>
+    <div class="process-step fade-up">
+      <div class="step-num">04</div>
+      <div class="step-icon">📬</div>
+      <div class="step-title">Livraison</div>
+      <div class="step-desc">Envoi soigné par La Poste ou remise en main propre. Disponible aussi sur Vinted.</div>
+    </div>
+  </div>
+</section>
+
+<!-- VIDEO -->
+<section id="video-section">
+  <p class="section-tag">En vidéo</p>
+  <h2 class="section-title" style="color:var(--green)">Voyez la magie<span class="section-script">par vous-même 🎬</span></h2>
+  <div class="video-wrapper fade-up">
+    <video autoplay muted loop playsinline>
+      <source src="minova-couture.mp4" type="video/mp4">
+    </video>
+    <div class="video-overlay-text">
+      <div class="vot-tag">MINOVA Couture · Fait Main</div>
+      <div class="vot-title">Du sac à la pochette en quelques gestes ✨</div>
+    </div>
+  </div>
+  <p class="video-caption">Tote bag en tissu wax africain · Se replie en pochette · 100% fait main</p>
+</section>
+
+<!-- AVIS -->
+<section id="avis">
+  <div class="fade-up" style="text-align:center">
+    <p class="section-tag">Ce qu'elles en disent</p>
+    <h2 class="section-title">Avis clients<span class="section-script">elles adorent ♡</span></h2>
+  </div>
+  <div class="avis-grid">
+    <div class="avis-card fade-up">
+      <div class="avis-stars">★★★★★</div>
+      <p class="avis-text">"J'adore mon tote bag Fleur d'Afrique ! Les couleurs sont magnifiques et la couture est impeccable. Je le porte partout."</p>
+      <div class="avis-author">
+        <div class="avis-avatar">AM</div>
+        <div><div class="avis-name">Aminata M.</div><div class="avis-loc">Paris · Vinted</div></div>
+      </div>
+    </div>
+    <div class="avis-card fade-up">
+      <div class="avis-stars">★★★★★</div>
+      <p class="avis-text">"Le concept du sac qui se replie est génial ! J'en ai commandé trois pour offrir en cadeau. Tout le monde était ravi."</p>
+      <div class="avis-author">
+        <div class="avis-avatar">SF</div>
+        <div><div class="avis-name">Sophie F.</div><div class="avis-loc">Lyon · Instagram</div></div>
+      </div>
+    </div>
+    <div class="avis-card fade-up">
+      <div class="avis-stars">★★★★★</div>
+      <p class="avis-text">"Livraison rapide, emballage soigné, et le sac est encore plus beau en vrai qu'en photo. Bravo MINOVA Couture !"</p>
+      <div class="avis-author">
+        <div class="avis-avatar">NK</div>
+        <div><div class="avis-name">Nadia K.</div><div class="avis-loc">Marseille · Vinted</div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact">
+  <p class="section-tag">Passez commande</p>
+  <h2 class="section-title">On crée votre sac<span class="section-script">avec amour ♡</span></h2>
+
+  <div class="contact-wrapper">
+    <div class="contact-info fade-up">
+      <p style="color:rgba(255,255,255,0.7);font-size:0.95rem;line-height:1.8;margin-bottom:1.5rem">
+        Chez MINOVA Couture, chaque création est réalisée à la main avec passion pour allier praticité, qualité et élégance.
+      </p>
+      <div class="contact-social">
+        <div class="social-item"><div class="social-icon">📷</div>@mamansevyencouture</div>
+        <div class="social-item"><div class="social-icon">🛍️</div>Vinted : minovacouture</div>
+        <div class="social-item"><div class="social-icon">📦</div>Livraison France entière</div>
+        <div class="social-item"><div class="social-icon">⏱️</div>Réponse sous 24h</div>
+      </div>
+      <div style="margin-top:2rem;background:rgba(255,255,255,0.1);border-radius:14px;padding:1.2rem;border:1px solid rgba(255,255,255,0.15)">
+        <p style="font-size:0.8rem;color:rgba(255,255,255,0.5);margin-bottom:0.3rem">Retrouvez-nous aussi sur</p>
+        <p style="font-size:1rem;font-weight:600;color:white">Vinted.fr → minovacouture</p>
+      </div>
+    </div>
+
+    <div class="contact-form-wrap fade-up">
+      <form class="contact-form" onsubmit="sendForm(event)">
+        <div class="form-row">
+          <div class="form-group"><input type="text" placeholder="Prénom" required></div>
+          <div class="form-group"><input type="text" placeholder="Nom" required></div>
+        </div>
+        <div class="form-group"><input type="email" placeholder="Votre email" required></div>
+        <div class="form-group">
+          <select id="selectModele" required>
+            <option value="" disabled selected>Choisir un modèle…</option>
+            <option>Fleur d'Afrique — 15€</option>
+            <option>Ocean Blue — 15€</option>
+            <option>Royal Blue — 15€</option>
+            <option>Neon Vagues — 15€</option>
+            <option>Violet Jungle — 15€</option>
+            <option>Éventails Roses — 15€</option>
+            <option>Vert Marguerites — 15€</option>
+            <option>Commande sur mesure</option>
+          </select>
+        </div>
+        <div class="form-group">
+          <textarea placeholder="Votre message, questions, détails…"></textarea>
+        </div>
+        <button type="submit" class="btn-white">Envoyer ma commande ✨</button>
+      </form>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="footer-logo"><span class="m">MINOVA</span><span class="c">Couture</span></div>
+  <p>© 2025 MINOVA Couture · Tote Bags Wax Africain · Fait Main avec ♥</p>
+  <p>📷 @mamansevyencouture</p>
+</footer>
+
+<!-- MODAL -->
+<div class="modal-bg" id="modalBg" onclick="closeModal(event)">
+  <div class="modal-box">
+    <button class="modal-close" onclick="document.getElementById('modalBg').classList.remove('open')">✕</button>
+    <div class="modal-icon">🌸</div>
+    <h2 class="modal-title">Merci !</h2>
+    <p class="modal-desc">Votre commande a bien été envoyée. On revient vers vous sous 24h pour confirmer et organiser la livraison.</p>
+    <button class="btn btn-green" onclick="document.getElementById('modalBg').classList.remove('open')">Parfait !</button>
+  </div>
+</div>
+
+<script>
+// ===== PRODUITS RÉELS =====
+const produits = [
+  { name:"Fleur d'Afrique",   sub:"Wax floral multicolore · fond noir",           img:"PHOTO-2026-06-15-20-39-03 2.jpg", badge:"⭐ Top vente", badgeGold:true  },
+  { name:"Ocean Blue",         sub:"Wax spirales bleues · créatures africaines",   img:"PHOTO-2026-06-15-20-39-03 3.jpg", badge:"",            badgeGold:false },
+  { name:"Royal Blue",         sub:"Wax bleu électrique · arabesques dorées",      img:"PHOTO-2026-06-15-20-39-03 4.jpg", badge:"",            badgeGold:false },
+  { name:"Neon Vagues",        sub:"Wax graphique · rose, jaune, turquoise",       img:"PHOTO-2026-06-15-20-39-03 5.jpg", badge:"Nouveau",     badgeGold:false },
+  { name:"Violet Jungle",      sub:"Wax violet · grandes feuilles émeraude",       img:"PHOTO-2026-06-15-20-39-03 6.jpg", badge:"",            badgeGold:false },
+  { name:"Éventails Roses",    sub:"Wax feuilles rose & violet · fond marine",     img:"PHOTO-2026-06-15-20-39-03.jpg",   badge:"",            badgeGold:false },
+  { name:"Vert Marguerites",   sub:"Wax fond vert · petites fleurs blanches",      img:"PHOTO-2026-06-15-20-39-03 7.jpg", badge:"",            badgeGold:false },
+];
+
+function buildGallery() {
+  const grid = document.getElementById('galleryGrid');
+  if (!grid) return;
+  produits.forEach((p, i) => {
+    const card = document.createElement('div');
+    card.className = 'gallery-card fade-up';
+    card.innerHTML = `
+      ${p.badge ? `<div class="badge-pill${p.badgeGold?' gold':''}">${p.badge}</div>` : ''}
+      <img src="${p.img}" alt="${p.name}" loading="lazy">
+      <div class="gallery-overlay">
+        <div class="gallery-name">${p.name}</div>
+        <div class="gallery-price">15 €</div>
+      </div>
+      <div class="gallery-hint">Voir le détail</div>
+    `;
+    card.addEventListener('click', () => openLightbox(i));
+    grid.appendChild(card);
+    setTimeout(() => {
+      const o = new IntersectionObserver(en => { en.forEach(e => { if(e.isIntersecting) e.target.classList.add('in'); }); }, {threshold:0.1});
+      o.observe(card);
+    }, 50 * i);
+  });
+}
+
+function openLightbox(i) {
+  const p = produits[i];
+  document.getElementById('lbImg').src  = p.img;
+  document.getElementById('lbImg').alt  = p.name;
+  document.getElementById('lbName').textContent = p.name;
+  document.getElementById('lbSub').textContent  = p.sub;
+  document.getElementById('lbBtn').onclick = () => { commander(p.name); document.getElementById('lightbox').classList.remove('open'); };
+  document.getElementById('lightbox').classList.add('open');
+}
+function closeLightbox(e) {
+  if (e.target === document.getElementById('lightbox'))
+    document.getElementById('lightbox').classList.remove('open');
+}
+
+// Sac 3D flip utilise la 1ère vraie photo
+function initBag3d() {
+  drawBagShape();
+  drawPouchShape();
+}
+
+function waxPattern(ctx, W, H) {
+  // Fond noir
+  ctx.fillStyle = '#090909'; ctx.fillRect(0,0,W,H);
+  // Grandes fleurs bleues
+  const flowers = [{x:W*.28,y:H*.32,r:Math.min(W,H)*.22},{x:W*.72,y:H*.68,r:Math.min(W,H)*.18}];
+  flowers.forEach(f => {
+    for(let p=0;p<8;p++){
+      const a=p/8*Math.PI*2;
+      ctx.beginPath();
+      ctx.ellipse(f.x+f.r*.65*Math.cos(a),f.y+f.r*.65*Math.sin(a),f.r*.5,f.r*.22,a,0,Math.PI*2);
+      ctx.fillStyle='#1565C0'; ctx.fill();
+      ctx.strokeStyle='#0a2a6e'; ctx.lineWidth=.8; ctx.stroke();
+    }
+    ctx.beginPath(); ctx.arc(f.x,f.y,f.r*.2,0,Math.PI*2); ctx.fillStyle='#FFD600'; ctx.fill();
+    ctx.beginPath(); ctx.arc(f.x,f.y,f.r*.1,0,Math.PI*2); ctx.fillStyle='#111'; ctx.fill();
+  });
+  // Fleurs orange rayées
+  [[W*.75,H*.25,Math.min(W,H)*.14],[W*.15,H*.75,Math.min(W,H)*.12]].forEach(([x,y,r])=>{
+    for(let p=0;p<7;p++){
+      const a=p/7*Math.PI*2;
+      ctx.save(); ctx.translate(x+r*.65*Math.cos(a),y+r*.65*Math.sin(a)); ctx.rotate(a);
+      ctx.beginPath(); ctx.ellipse(0,0,r*.48,r*.2,0,0,Math.PI*2);
+      ctx.fillStyle='#E65100'; ctx.fill();
+      for(let s=0;s<4;s++){ ctx.beginPath(); ctx.moveTo(-r*.35+s*r*.24,-r*.16); ctx.lineTo(-r*.35+s*r*.24,r*.16); ctx.strokeStyle='#FF8F00'; ctx.lineWidth=1.2; ctx.stroke(); }
+      ctx.restore();
+    }
+    ctx.beginPath(); ctx.arc(x,y,r*.2,0,Math.PI*2); ctx.fillStyle='#FFD600'; ctx.fill();
+  });
+  // Petites étoiles roses
+  [[W*.5,H*.12,Math.min(W,H)*.07],[W*.88,H*.45,Math.min(W,H)*.06],[W*.08,H*.5,Math.min(W,H)*.06]].forEach(([x,y,r])=>{
+    for(let p=0;p<5;p++){
+      const a=p/5*Math.PI*2-Math.PI/2, b=a+Math.PI/5;
+      ctx.beginPath(); ctx.moveTo(x+r*Math.cos(a),y+r*Math.sin(a));
+      ctx.lineTo(x+r*.4*Math.cos(b),y+r*.4*Math.sin(b));
+      ctx.lineTo(x+r*Math.cos(a+Math.PI*2/5),y+r*Math.sin(a+Math.PI*2/5));
+      ctx.fillStyle='#E91E63'; ctx.fill();
+    }
+  });
+}
+
+function drawBagShape() {
+  const canvas = document.getElementById('bagCanvas');
+  if (!canvas) return;
+  const ctx = canvas.getContext('2d');
+  const W = canvas.width, H = canvas.height;
+  ctx.clearRect(0,0,W,H);
+
+  const bx=18, by=55, bw=W-36, bh=H-65, br=14;
+
+  // Anses
+  ctx.save();
+  ctx.strokeStyle='#3d2a1a'; ctx.lineWidth=10; ctx.lineCap='round';
+  ctx.beginPath(); ctx.moveTo(bx+bw*.25,by+4); ctx.bezierCurveTo(bx+bw*.25,by-38,bx+bw*.45,by-38,bx+bw*.45,by+4); ctx.stroke();
+  ctx.beginPath(); ctx.moveTo(bx+bw*.55,by+4); ctx.bezierCurveTo(bx+bw*.55,by-38,bx+bw*.75,by-38,bx+bw*.75,by+4); ctx.stroke();
+  ctx.strokeStyle='#cbb89a'; ctx.lineWidth=6;
+  ctx.beginPath(); ctx.moveTo(bx+bw*.25,by+4); ctx.bezierCurveTo(bx+bw*.25,by-38,bx+bw*.45,by-38,bx+bw*.45,by+4); ctx.stroke();
+  ctx.beginPath(); ctx.moveTo(bx+bw*.55,by+4); ctx.bezierCurveTo(bx+bw*.55,by-38,bx+bw*.75,by-38,bx+bw*.75,by+4); ctx.stroke();
+  ctx.restore();
+
+  // Clip sur forme sac
+  ctx.save();
+  ctx.beginPath();
+  ctx.moveTo(bx+br,by); ctx.lineTo(bx+bw-br,by);
+  ctx.quadraticCurveTo(bx+bw,by,bx+bw,by+br);
+  ctx.lineTo(bx+bw,by+bh-br);
+  ctx.quadraticCurveTo(bx+bw,by+bh,bx+bw-br,by+bh);
+  ctx.lineTo(bx+br,by+bh);
+  ctx.quadraticCurveTo(bx,by+bh,bx,by+bh-br);
+  ctx.lineTo(bx,by+br);
+  ctx.quadraticCurveTo(bx,by,bx+br,by);
+  ctx.closePath();
+  ctx.clip();
+  // Pattern wax à l'intérieur
+  waxPattern(ctx, W, H);
+  ctx.restore();
+
+  // Contour sac
+  ctx.save();
+  ctx.beginPath();
+  ctx.moveTo(bx+br,by); ctx.lineTo(bx+bw-br,by);
+  ctx.quadraticCurveTo(bx+bw,by,bx+bw,by+br);
+  ctx.lineTo(bx+bw,by+bh-br);
+  ctx.quadraticCurveTo(bx+bw,by+bh,bx+bw-br,by+bh);
+  ctx.lineTo(bx+br,by+bh);
+  ctx.quadraticCurveTo(bx,by+bh,bx,by+bh-br);
+  ctx.lineTo(bx,by+br);
+  ctx.quadraticCurveTo(bx,by,bx+br,by);
+  ctx.closePath();
+  ctx.strokeStyle='rgba(0,0,0,0.35)'; ctx.lineWidth=2; ctx.stroke();
+  ctx.restore();
+
+  // Étiquette MINOVA
+  const lw=90, lh=26, lx=W/2-lw/2, ly=by+bh-48;
+  ctx.fillStyle='rgba(255,255,255,0.95)'; ctx.beginPath(); ctx.roundRect(lx,ly,lw,lh,5); ctx.fill();
+  ctx.fillStyle='#2a4a1e'; ctx.font='bold 9px Inter,sans-serif'; ctx.textAlign='center';
+  ctx.fillText('MINOVA', W/2, ly+11);
+  ctx.fillStyle='#8b5e3c'; ctx.font='italic 8px Georgia,serif';
+  ctx.fillText('& Couture', W/2, ly+21);
+}
+
+function drawPouchShape() {
+  const canvas = document.getElementById('pouchCanvas');
+  if (!canvas) return;
+  const ctx = canvas.getContext('2d');
+  const W = canvas.width, H = canvas.height;
+  ctx.clearRect(0,0,W,H);
+
+  const px=12, py=30, pw=W-24, ph=H-42, br=12;
+  const flapH = 42;
+
+  // Clip global forme pochette (corps)
+  ctx.save();
+  ctx.beginPath();
+  ctx.moveTo(px+br,py+flapH); ctx.lineTo(px+pw-br,py+flapH);
+  ctx.quadraticCurveTo(px+pw,py+flapH,px+pw,py+flapH+br);
+  ctx.lineTo(px+pw,py+ph-br);
+  ctx.quadraticCurveTo(px+pw,py+ph,px+pw-br,py+ph);
+  ctx.lineTo(px+br,py+ph);
+  ctx.quadraticCurveTo(px,py+ph,px,py+ph-br);
+  ctx.lineTo(px,py+flapH+br);
+  ctx.quadraticCurveTo(px,py+flapH,px+br,py+flapH);
+  ctx.closePath();
+  ctx.clip();
+  waxPattern(ctx, W, H);
+  ctx.restore();
+
+  // Contour corps
+  ctx.save();
+  ctx.beginPath();
+  ctx.moveTo(px+br,py+flapH); ctx.lineTo(px+pw-br,py+flapH);
+  ctx.quadraticCurveTo(px+pw,py+flapH,px+pw,py+flapH+br);
+  ctx.lineTo(px+pw,py+ph-br);
+  ctx.quadraticCurveTo(px+pw,py+ph,px+pw-br,py+ph);
+  ctx.lineTo(px+br,py+ph);
+  ctx.quadraticCurveTo(px,py+ph,px,py+ph-br);
+  ctx.lineTo(px,py+flapH+br);
+  ctx.quadraticCurveTo(px,py+flapH,px+br,py+flapH);
+  ctx.closePath();
+  ctx.strokeStyle='rgba(0,0,0,0.3)'; ctx.lineWidth=1.5; ctx.stroke();
+  ctx.restore();
+
+  // Rabat (clip + pattern + overlay sombre)
+  ctx.save();
+  ctx.beginPath();
+  ctx.moveTo(px+br,py); ctx.lineTo(px+pw-br,py);
+  ctx.quadraticCurveTo(px+pw,py,px+pw,py+br);
+  ctx.lineTo(px+pw,py+flapH+8);
+  ctx.lineTo(px,py+flapH+8);
+  ctx.lineTo(px,py+br);
+  ctx.quadraticCurveTo(px,py,px+br,py);
+  ctx.closePath();
+  ctx.clip();
+  waxPattern(ctx, W, H);
+  ctx.fillStyle='rgba(0,0,0,0.18)'; ctx.fillRect(0,0,W,H);
+  ctx.restore();
+
+  // Contour rabat
+  ctx.save();
+  ctx.beginPath();
+  ctx.moveTo(px+br,py); ctx.lineTo(px+pw-br,py);
+  ctx.quadraticCurveTo(px+pw,py,px+pw,py+br);
+  ctx.lineTo(px+pw,py+flapH+8);
+  ctx.lineTo(px,py+flapH+8);
+  ctx.lineTo(px,py+br);
+  ctx.quadraticCurveTo(px,py,px+br,py);
+  ctx.closePath();
+  ctx.strokeStyle='rgba(0,0,0,0.3)'; ctx.lineWidth=1.5; ctx.stroke();
+  ctx.restore();
+
+  // Bouton-pression doré
+  const bx2=W/2, by2=py+flapH+6;
+  ctx.beginPath(); ctx.arc(bx2,by2,9,0,Math.PI*2); ctx.fillStyle='#c8a84b'; ctx.fill();
+  ctx.beginPath(); ctx.arc(bx2,by2,6,0,Math.PI*2); ctx.fillStyle='#e6c56b'; ctx.fill();
+  ctx.beginPath(); ctx.arc(bx2,by2,3,0,Math.PI*2); ctx.fillStyle='#a07830'; ctx.fill();
+
+  // Étiquette MINOVA
+  const lw=78, lh=22, lx=W/2-lw/2, ly=py+ph-30;
+  ctx.fillStyle='rgba(255,255,255,0.95)'; ctx.beginPath(); ctx.roundRect(lx,ly,lw,lh,4); ctx.fill();
+  ctx.fillStyle='#2a4a1e'; ctx.font='bold 8px Inter,sans-serif'; ctx.textAlign='center';
+  ctx.fillText('MINOVA', W/2, ly+10);
+  ctx.fillStyle='#8b5e3c'; ctx.font='italic 7px Georgia,serif';
+  ctx.fillText('& Couture', W/2, ly+19);
+}
+
+function initCanvas() {
+  buildGallery();
+  initBag3d();
+}
+
+// Placeholder pour les patterns (plus utilisés mais gardés pour éviter les erreurs)
+function drawFloral(){}
+function drawSpiral(){}
+function drawArabesque(){}
+function drawVagues(){}
+function drawJungle(){}
+
+// ancienne référence tissusGrid (section cachée)
+const tissusData = [];
+
+// ===== PATTERNS WAX — fidèles aux vraies photos (legacy, non utilisés) =====
+
+// 1. FLEUR D'AFRIQUE — fond noir, grandes fleurs colorées wax
+function drawFloral(ctx, W, H) {
+  ctx.fillStyle = '#0a0a0a'; ctx.fillRect(0,0,W,H);
+  // petits étoiles/points de fond
+  for(let i=0;i<120;i++){
+    ctx.beginPath(); ctx.arc(Math.random()*W,Math.random()*H,1+Math.random()*2,0,Math.PI*2);
+    const rc=['#ff69b4','#ffd700','#00bfff','#ff6b35','#adff2f'];
+    ctx.fillStyle=rc[Math.floor(Math.random()*rc.length)]+'88'; ctx.fill();
+  }
+  // grandes fleurs bleues (type dahlia)
+  const fleurs=[
+    {x:W*0.25,y:H*0.3,r:H*0.22,col:'#1565C0',petales:8},
+    {x:W*0.72,y:H*0.65,r:H*0.18,col:'#0D47A1',petales:8},
+  ];
+  fleurs.forEach(f=>{
+    for(let p=0;p<f.petales;p++){
+      const a=p/f.petales*Math.PI*2;
+      ctx.beginPath();
+      ctx.ellipse(f.x+f.r*0.6*Math.cos(a),f.y+f.r*0.6*Math.sin(a),f.r*0.55,f.r*0.28,a,0,Math.PI*2);
+      ctx.fillStyle=f.col; ctx.fill();
+      ctx.strokeStyle='#0a2a6e'; ctx.lineWidth=1; ctx.stroke();
+    }
+    // points noirs sur pétales
+    for(let p=0;p<f.petales;p++){
+      const a=p/f.petales*Math.PI*2;
+      for(let d=0;d<3;d++){
+        ctx.beginPath();
+        ctx.arc(f.x+f.r*(0.4+d*0.1)*Math.cos(a),f.y+f.r*(0.4+d*0.1)*Math.sin(a),2,0,Math.PI*2);
+        ctx.fillStyle='#000'; ctx.fill();
+      }
+    }
+    ctx.beginPath(); ctx.arc(f.x,f.y,f.r*0.22,0,Math.PI*2);
+    ctx.fillStyle='#111'; ctx.fill();
+  });
+  // fleurs rayées orange/rouge
+  [[W*0.7,H*0.25,H*0.16],[W*0.15,H*0.72,H*0.14]].forEach(([x,y,r])=>{
+    for(let p=0;p<7;p++){
+      const a=p/7*Math.PI*2;
+      ctx.save(); ctx.translate(x+r*0.65*Math.cos(a),y+r*0.65*Math.sin(a)); ctx.rotate(a);
+      ctx.beginPath(); ctx.ellipse(0,0,r*0.5,r*0.22,0,0,Math.PI*2);
+      // rayures
+      ctx.fillStyle='#E65100'; ctx.fill();
+      ctx.strokeStyle='#BF360C'; ctx.lineWidth=0.8; ctx.stroke();
+      for(let s=0;s<4;s++){
+        ctx.beginPath(); ctx.moveTo(-r*0.4+s*r*0.25,- r*0.18); ctx.lineTo(-r*0.4+s*r*0.25,r*0.18);
+        ctx.strokeStyle='#FF8F00'; ctx.lineWidth=1.2; ctx.stroke();
+      }
+      ctx.restore();
+    }
+    ctx.beginPath(); ctx.arc(x,y,r*0.2,0,Math.PI*2); ctx.fillStyle='#FFD600'; ctx.fill();
+    ctx.beginPath(); ctx.arc(x,y,r*0.1,0,Math.PI*2); ctx.fillStyle='#111'; ctx.fill();
+  });
+  // fleurs vertes rayées
+  [[W*0.45,H*0.8,H*0.13],[W*0.85,H*0.45,H*0.11]].forEach(([x,y,r])=>{
+    for(let p=0;p<6;p++){
+      const a=p/6*Math.PI*2;
+      ctx.save(); ctx.translate(x+r*0.65*Math.cos(a),y+r*0.65*Math.sin(a)); ctx.rotate(a);
+      ctx.beginPath(); ctx.ellipse(0,0,r*0.48,r*0.2,0,0,Math.PI*2);
+      ctx.fillStyle='#2E7D32'; ctx.fill();
+      for(let s=0;s<3;s++){
+        ctx.beginPath(); ctx.moveTo(-r*0.3+s*r*0.3,-r*0.16); ctx.lineTo(-r*0.3+s*r*0.3,r*0.16);
+        ctx.strokeStyle='#1B5E20'; ctx.lineWidth=1.2; ctx.stroke();
+      }
+      ctx.restore();
+    }
+    ctx.beginPath(); ctx.arc(x,y,r*0.18,0,Math.PI*2); ctx.fillStyle='#FFD600'; ctx.fill();
+  });
+  // étoiles roses/magenta
+  [[W*0.55,H*0.15,H*0.09],[W*0.05,H*0.45,H*0.08],[W*0.9,H*0.85,H*0.07]].forEach(([x,y,r])=>{
+    for(let p=0;p<5;p++){
+      const a=p/5*Math.PI*2-Math.PI/2;
+      const b=a+Math.PI/5;
+      ctx.beginPath();
+      ctx.moveTo(x+r*Math.cos(a),y+r*Math.sin(a));
+      ctx.lineTo(x+r*0.4*Math.cos(b),y+r*0.4*Math.sin(b));
+      ctx.lineTo(x+r*Math.cos(a+Math.PI*2/5),y+r*Math.sin(a+Math.PI*2/5));
+      ctx.fillStyle='#E91E63'; ctx.fill();
+    }
+  });
+}
+
+// 2. OCEAN BLUE — fond bleu avec cercles concentriques + créatures rouges
+function drawSpiral(ctx, W, H) {
+  ctx.fillStyle='#2E4DA0'; ctx.fillRect(0,0,W,H);
+  // réseau de cercles concentriques (vague wax)
+  const step=32;
+  for(let cy=step/2;cy<H+step;cy+=step){
+    for(let cx=step/2;cx<W+step;cx+=step){
+      for(let rr=4;rr<=step*0.7;rr+=7){
+        ctx.beginPath(); ctx.arc(cx,cy,rr,0,Math.PI*2);
+        ctx.strokeStyle=`rgba(255,255,255,${0.06+rr/step*0.08})`; ctx.lineWidth=0.8; ctx.stroke();
+      }
+    }
+  }
+  // créatures africaines ornementales (style homard/crabe stylisé)
+  const positions=[[W*0.2,H*0.2],[W*0.7,H*0.18],[W*0.15,H*0.6],[W*0.65,H*0.58],[W*0.4,H*0.85],[W*0.88,H*0.82]];
+  positions.forEach(([x,y])=>{
+    const s=H*0.11;
+    // corps
+    ctx.beginPath(); ctx.ellipse(x,y,s*0.55,s*0.3,0,0,Math.PI*2);
+    ctx.fillStyle='#B71C1C'; ctx.fill();
+    ctx.strokeStyle='#7B0000'; ctx.lineWidth=1; ctx.stroke();
+    // motifs sur corps
+    for(let i=0;i<4;i++){
+      ctx.beginPath(); ctx.arc(x-s*0.3+i*s*0.2,y,s*0.08,0,Math.PI*2);
+      ctx.fillStyle='#D32F2F'; ctx.fill();
+    }
+    // tête noire
+    ctx.beginPath(); ctx.ellipse(x,y-s*0.32,s*0.25,s*0.22,0,0,Math.PI*2);
+    ctx.fillStyle='#111'; ctx.fill();
+    // antennes
+    [[-1,1]].forEach(([_,d])=>{
+      [-1,1].forEach(side=>{
+        ctx.beginPath(); ctx.moveTo(x+side*s*0.15,y-s*0.45);
+        ctx.bezierCurveTo(x+side*s*0.4,y-s*0.8,x+side*s*0.6,y-s*0.6,x+side*s*0.7,y-s*0.3);
+        ctx.strokeStyle='#EF5350'; ctx.lineWidth=1.5; ctx.stroke();
+      });
+    });
+    // pattes
+    for(let i=0;i<3;i++){
+      [-1,1].forEach(side=>{
+        ctx.beginPath();
+        ctx.moveTo(x+side*s*0.4,y-s*0.1+i*s*0.18);
+        ctx.lineTo(x+side*s*0.75,y-s*0.25+i*s*0.22);
+        ctx.strokeStyle='#C62828'; ctx.lineWidth=1.2; ctx.stroke();
+      });
+    }
+    // queue/écailles bas
+    for(let i=0;i<3;i++){
+      ctx.beginPath(); ctx.ellipse(x+(i-1)*s*0.22,y+s*0.38,s*0.14,s*0.1,0,0,Math.PI*2);
+      ctx.fillStyle='#E53935'; ctx.fill(); ctx.strokeStyle='#7B0000'; ctx.lineWidth=0.8; ctx.stroke();
+    }
+  });
+}
+
+// 3. ROYAL BLUE — fond bleu électrique + grandes fleurs arabesques crème
+function drawArabesque(ctx, W, H) {
+  ctx.fillStyle='#1A237E'; ctx.fillRect(0,0,W,H);
+  // fleurs mandala style arabesque
+  const pos=[[W*0.25,H*0.28,H*0.24],[W*0.75,H*0.25,H*0.2],[W*0.15,H*0.72,H*0.18],[W*0.65,H*0.72,H*0.22],[W*0.92,H*0.5,H*0.12]];
+  pos.forEach(([x,y,r])=>{
+    // pétales extérieurs arrondis
+    for(let p=0;p<8;p++){
+      const a=p/8*Math.PI*2;
+      ctx.beginPath();
+      ctx.ellipse(x+r*0.7*Math.cos(a),y+r*0.7*Math.sin(a),r*0.35,r*0.18,a,0,Math.PI*2);
+      ctx.fillStyle='#E8DCC8'; ctx.fill();
+      ctx.strokeStyle='#C4B49A'; ctx.lineWidth=0.8; ctx.stroke();
+      // points sur pétales
+      for(let d=1;d<=3;d++){
+        ctx.beginPath();
+        ctx.arc(x+r*(0.5+d*0.06)*Math.cos(a),y+r*(0.5+d*0.06)*Math.sin(a),2.5,0,Math.PI*2);
+        ctx.fillStyle='#1A237E'; ctx.fill();
+      }
+    }
+    // pétales intérieurs pointus
+    for(let p=0;p<8;p++){
+      const a=p/8*Math.PI*2+Math.PI/8;
+      ctx.beginPath();
+      ctx.ellipse(x+r*0.38*Math.cos(a),y+r*0.38*Math.sin(a),r*0.22,r*0.1,a,0,Math.PI*2);
+      ctx.fillStyle='#D4C4A8'; ctx.fill();
+    }
+    // centre
+    ctx.beginPath(); ctx.arc(x,y,r*0.18,0,Math.PI*2);
+    ctx.fillStyle='#E8DCC8'; ctx.fill();
+    ctx.beginPath(); ctx.arc(x,y,r*0.1,0,Math.PI*2);
+    ctx.fillStyle='#1A237E'; ctx.fill();
+    // ring décoratif
+    ctx.beginPath(); ctx.arc(x,y,r*0.95,0,Math.PI*2);
+    ctx.strokeStyle='rgba(232,220,200,0.15)'; ctx.lineWidth=1; ctx.stroke();
+  });
+  // feuilles légères
+  for(let i=0;i<14;i++){
+    const x=Math.random()*W,y=Math.random()*H,l=H*0.06+Math.random()*H*0.06,a=Math.random()*Math.PI*2;
+    ctx.save(); ctx.translate(x,y); ctx.rotate(a);
+    ctx.beginPath(); ctx.moveTo(0,0);
+    ctx.bezierCurveTo(l*0.3,-l*0.3,l*0.7,-l*0.3,l,0);
+    ctx.bezierCurveTo(l*0.7,l*0.3,l*0.3,l*0.3,0,0);
+    ctx.fillStyle='rgba(232,220,200,0.12)'; ctx.fill();
+    ctx.restore();
+  }
+}
+
+// 4. NEON VAGUES — fond marine foncé + éventails/vagues en rose, jaune, turquoise
+function drawVagues(ctx, W, H) {
+  ctx.fillStyle='#0D1B4A'; ctx.fillRect(0,0,W,H);
+  // éventails superposés style wax
+  const fans=[
+    {x:W*0.05,y:H*0.05,r:W*0.55,a1:-0.1,a2:0.7,col:'#00BCD4'},
+    {x:W*0.55,y:H*0.0,r:W*0.55,a1:0.15,a2:0.9,col:'#E91E63'},
+    {x:W*0.0,y:H*0.5,r:W*0.55,a1:-0.2,a2:0.6,col:'#FDD835'},
+    {x:W*0.5,y:H*0.45,r:W*0.55,a1:0.1,a2:0.85,col:'#E91E63'},
+    {x:W*0.02,y:H*0.95,r:W*0.55,a1:-0.15,a2:0.65,col:'#00BCD4'},
+    {x:W*0.52,y:H*0.9,r:W*0.55,a1:0.05,a2:0.8,col:'#FDD835'},
+  ];
+  fans.forEach(f=>{
+    const lines=18;
+    for(let i=0;i<=lines;i++){
+      const a=f.a1+(f.a2-f.a1)*i/lines;
+      const r2=f.r*(0.4+i/lines*0.6);
+      ctx.beginPath();
+      ctx.arc(f.x,f.y,r2,f.a1,a);
+      ctx.strokeStyle=f.col+(i%2===0?'cc':'99');
+      ctx.lineWidth=3+Math.sin(i/lines*Math.PI)*4;
+      ctx.stroke();
+    }
+    // contour net
+    ctx.beginPath(); ctx.moveTo(f.x,f.y);
+    ctx.arc(f.x,f.y,f.r*0.95,f.a1,f.a2);
+    ctx.closePath();
+    ctx.strokeStyle=f.col; ctx.lineWidth=2; ctx.stroke();
+  });
+  // ligne noire de séparation entre éventails
+  for(let i=0;i<6;i++){
+    ctx.beginPath();
+    ctx.moveTo(Math.random()*W,0); ctx.lineTo(Math.random()*W,H);
+    ctx.strokeStyle='rgba(13,27,74,0.7)'; ctx.lineWidth=4; ctx.stroke();
+  }
+}
+
+// 5. VIOLET JUNGLE — fond lavande/violet + grandes feuilles violet foncé contour turquoise
+function drawJungle(ctx, W, H) {
+  ctx.fillStyle='#7B5EA7'; ctx.fillRect(0,0,W,H);
+  // points blancs de fond
+  for(let i=0;i<80;i++){
+    ctx.beginPath(); ctx.arc(Math.random()*W,Math.random()*H,1.5,0,Math.PI*2);
+    ctx.fillStyle='rgba(255,255,255,0.25)'; ctx.fill();
+  }
+  // grandes feuilles stylisées
+  const leaves=[
+    [W*0.15,H*0.2,H*0.45,-0.3],
+    [W*0.6,H*0.08,H*0.52,0.4],
+    [W*0.05,H*0.65,H*0.42,0.2],
+    [W*0.55,H*0.52,H*0.48,-0.5],
+    [W*0.82,H*0.3,H*0.35,0.6],
+    [W*0.35,H*0.78,H*0.4,-0.2],
+    [W*0.78,H*0.72,H*0.3,0.8],
+  ];
+  leaves.forEach(([x,y,s,rot])=>{
+    ctx.save(); ctx.translate(x,y); ctx.rotate(rot);
+    // ombre foncée
+    ctx.beginPath();
+    ctx.moveTo(0,0);
+    ctx.bezierCurveTo(s*0.3,-s*0.5, s*0.7,-s*0.5, s,0);
+    ctx.bezierCurveTo(s*0.7,s*0.45, s*0.3,s*0.45, 0,0);
+    ctx.fillStyle='#4A2580'; ctx.fill();
+    // contour turquoise/teal
+    ctx.strokeStyle='#00BFA5'; ctx.lineWidth=2.5; ctx.stroke();
+    // nervure centrale
+    ctx.beginPath(); ctx.moveTo(0,0); ctx.lineTo(s,0);
+    ctx.strokeStyle='rgba(0,191,165,0.5)'; ctx.lineWidth=1.2; ctx.stroke();
+    // nervures latérales
+    for(let n=1;n<=5;n++){
+      const nx=s*n/6, ny=s*0.08;
+      [-1,1].forEach(side=>{
+        ctx.beginPath(); ctx.moveTo(nx,0);
+        ctx.quadraticCurveTo(nx+s*0.05,side*ny*0.5,nx+s*0.04,side*ny);
+        ctx.strokeStyle='rgba(0,191,165,0.3)'; ctx.lineWidth=0.8; ctx.stroke();
+      });
+    }
+    // points blancs sur feuille
+    for(let i=0;i<8;i++){
+      ctx.beginPath();
+      ctx.arc(s*(0.2+Math.random()*0.6),(Math.random()-0.5)*s*0.25,2,0,Math.PI*2);
+      ctx.fillStyle='rgba(255,255,255,0.4)'; ctx.fill();
+    }
+    ctx.restore();
+  });
+}
+
+const produitsData = [
+  {name:"Fleur d'Afrique", sub:'Wax floral multicolore · fond noir', fn:drawFloral, badge:'⭐ Top vente', badgeClass:'gold'},
+  {name:'Ocean Blue',      sub:'Wax spirales bleues · motifs africains', fn:drawSpiral, badge:'Nouveau', badgeClass:''},
+  {name:'Royal Blue',      sub:'Wax bleu électrique · fleurs arabesques', fn:drawArabesque, badge:'', badgeClass:''},
+  {name:'Neon Vagues',     sub:'Wax graphique · rose, jaune, turquoise', fn:drawVagues, badge:'', badgeClass:''},
+  {name:'Violet Jungle',   sub:'Wax violet · grandes feuilles émeraude', fn:drawJungle, badge:'', badgeClass:''},
+];
+
+
+// FLIP BAG
+let flipped = false;
+function flipBag() {
+  flipped = !flipped;
+  document.getElementById('bagDemo').classList.toggle('flipped', flipped);
+  document.getElementById('flipText').textContent = flipped ? 'Voir en tote bag' : 'Voir replié en pochette';
+  document.getElementById('flipIcon').textContent = flipped ? '👜' : '🔄';
+}
+
+// COMMANDER
+function commander(modele) {
+  const sel = document.getElementById('selectModele');
+  if(sel) {
+    for(let o of sel.options){
+      if(o.text.startsWith(modele)){sel.value=o.value||o.text; break;}
+    }
+  }
+  document.querySelector('#contact').scrollIntoView({behavior:'smooth'});
+}
+
+// FORM
+function sendForm(e) {
+  e.preventDefault();
+  document.getElementById('modalBg').classList.add('open');
+}
+function closeModal(e) {
+  if(e.target===document.getElementById('modalBg'))
+    document.getElementById('modalBg').classList.remove('open');
+}
+
+// SCROLL ANIMATIONS
+const obs = new IntersectionObserver(entries=>{
+  entries.forEach(en=>{ if(en.isIntersecting) en.target.classList.add('in'); });
+},{threshold:0.1});
+document.querySelectorAll('.fade-up').forEach(el=>obs.observe(el));
+
+// SMOOTH SCROLL
+document.querySelectorAll('a[href^="#"]').forEach(a=>{
+  a.addEventListener('click',e=>{
+    const t=document.querySelector(a.getAttribute('href'));
+    if(t){e.preventDefault();t.scrollIntoView({behavior:'smooth'});}
+  });
+});
+
+window.addEventListener('load', initCanvas);
+</script>
+</body>
+</html>
